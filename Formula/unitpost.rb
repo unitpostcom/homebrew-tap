@@ -3,28 +3,28 @@
 class Unitpost < Formula
   desc "Official Unitpost CLI: send email and SMS from your terminal, scripts and CI"
   homepage "https://www.unitpost.com/docs/cli"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.5.0/unitpost-darwin-arm64.tar.gz"
-      sha256 "b837608f81a04380d06cfea58f687775b764d2f2a200927da06d7aef55ab2047"
+      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.6.0/unitpost-darwin-arm64.tar.gz"
+      sha256 "e146e92af4c372234acec41440f541665075540c2b007a7c9f040e5911836dd7"
     end
     on_intel do
-      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.5.0/unitpost-darwin-x64.tar.gz"
-      sha256 "89925c02513429d546d757797f34c90d211165d7b8f8a1313b63dd113ae899c8"
+      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.6.0/unitpost-darwin-x64.tar.gz"
+      sha256 "0d1d9ddf71274ba5d9b13f7325e8ab8915b1b04b058295cfb8e7c120f90a673b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.5.0/unitpost-linux-arm64.tar.gz"
-      sha256 "6f49d0beb66920263c9b0c90faa4bab6c1ce72b0d5ad04f42861c82fe688c213"
+      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.6.0/unitpost-linux-arm64.tar.gz"
+      sha256 "a008e498242c4d964397f8be79a1d35ce72986f81c689098c000cda5de303d6a"
     end
     on_intel do
-      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.5.0/unitpost-linux-x64.tar.gz"
-      sha256 "a38f7ed5afd853a44f74d163d10c129e2ea5db42477fc889e80cb7763b31fc9a"
+      url "https://github.com/unitpostcom/unitpost-cli/releases/download/v0.6.0/unitpost-linux-x64.tar.gz"
+      sha256 "a48e4424d05ddc1d5424ae5f2303091907ea8926a450a6dea87adac259d93a6f"
     end
   end
 
